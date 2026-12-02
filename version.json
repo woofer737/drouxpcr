@@ -1,7 +1,28 @@
 {
-  "version": "1.58.7",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.58.7.zip",
+  "version": "1.59.0",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.0.zip",
   "changelog": [
+    {
+      "version": "1.59.0",
+      "date": "2026-12-01",
+      "changes": [
+        "Comptes de crédit : nouveau « Rapport PDF à une date précise ». Il donne le solde dû et le dépôt de chaque compte tels qu'ils étaient à la fin de la journée choisie (soldes actuels moins les mouvements datés après cette journée). Les comptes créés après cette date n'y sont pas. Option pour exclure les clients à 0 $."
+      ]
+    },
+    {
+      "version": "1.58.9",
+      "date": "2026-12-01",
+      "changes": [
+        "Comptes à recevoir : les tranches d'âge (0-30 / 31-60 / 61-90 / 90+ j) partent maintenant de la DATE DE FACTURE, et non plus de l'échéance. Ex. une facture du 1er octobre a 61 jours le 1er décembre : elle va dans 61-90 j. S'applique au rapport d'âge, à la fiche client, aux états de compte et aux formules du classeur Excel."
+      ]
+    },
+    {
+      "version": "1.58.8",
+      "date": "2026-12-01",
+      "changes": [
+        "Rapport d'âge des comptes à recevoir : on peut maintenant choisir une journée précise au lieu de la fin d'un mois (liste « Date de référence » : Fin du mois / Journée précise). Les factures et paiements postérieurs à cette date ne sont pas comptés."
+      ]
+    },
     {
       "version": "1.58.7",
       "date": "2026-11-25",
