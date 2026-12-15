@@ -1,7 +1,32 @@
 {
-  "version": "1.59.0",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.0.zip",
+  "version": "1.59.3",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.3.zip",
   "changelog": [
+    {
+      "version": "1.59.3",
+      "date": "2026-12-15",
+      "changes": [
+        "Comptes à recevoir : la synchronisation AUTOMATIQUE vers le classeur Excel est arrêtée par défaut (Kubios est la source des données). Le bouton « Synchroniser vers Excel » reste là pour le faire à la main au besoin, et un administrateur peut la réactiver avec la case « auto » à côté du bouton."
+      ]
+    },
+    {
+      "version": "1.59.2",
+      "date": "2026-12-15",
+      "changes": [
+        "Horaires : nouveau bouton « PDF brouillon » pour imprimer l'horaire AVANT de le publier aux employés. Filigrane « BROUILLON », et chaque case différente de l'horaire déjà publié est encadrée en bleu (« retiré » = quart publié qui n'est plus au brouillon). L'ancien bouton s'appelle maintenant « PDF publié ».",
+        "Lenteurs : la synchronisation du classeur Excel des comptes à recevoir (20-30 s de calcul, toutes les 3 minutes après un changement) roule maintenant dans un processus séparé. Avant, elle ralentissait toutes les pages de Kubios pendant ce temps (clic à refaire, page des clients ou rapport qui restait vide).",
+        "Synchronisation Excel : si elle échoue (ex. classeur ouvert dans Excel sur le serveur), le message s'affiche dans Comptes à recevoir et Kubios attend 15 minutes avant de réessayer, au lieu de recommencer sans arrêt. Un changement fait pendant une synchronisation n'est plus oublié.",
+        "La synchronisation Lightspeed des comptes de crédit ne relance plus la synchronisation Excel quand rien n'a changé.",
+        "Comptes à recevoir et Rapport des ventes : une requête qui échoue est réessayée automatiquement, avec un message « Réessayer » au besoin, au lieu de laisser la page vide."
+      ]
+    },
+    {
+      "version": "1.59.1",
+      "date": "2026-12-02",
+      "changes": [
+        "Rapport des ventes par catégorie : nouveau bouton « Relire de Lightspeed et regénérer ». Après une modification faite dans Lightspeed, choisis la journée touchée : Kubios la relit dans Lightspeed (ventes, taxes, paiements), remplace ses chiffres, puis regénère le rapport de la période choisie."
+      ]
+    },
     {
       "version": "1.59.0",
       "date": "2026-12-01",
