@@ -1,7 +1,16 @@
 {
-  "version": "1.59.8",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.8.zip",
+  "version": "1.59.9",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.9.zip",
   "changelog": [
+    {
+      "version": "1.59.9",
+      "date": "2026-12-17",
+      "changes": [
+        "Nouveau mode de paiement « Carte-cadeau ». Lightspeed range les cartes-cadeaux sur un compte client : Kubios les classait sous « Compte à recevoir ». Les paiements déjà gardés sont corrigés une fois.",
+        "Rapport comptable mensuel : nouvelle ligne de paiement « Carte-cadeau » (GL 2050). Une carte vendue y paraît en négatif (ex. −75 $ : crédit au compte 2050, l'argent reçu étant déjà dans Comptant, Interac…).",
+        "Rapport des ventes (Trésorerie) : « Compte client : dépôts de carte-cadeau » sur sa propre ligne, comme le rapport Paiements de Lightspeed (« Dépôt de carte-cadeau »)."
+      ]
+    },
     {
       "version": "1.59.8",
       "date": "2026-12-17",
