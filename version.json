@@ -1,7 +1,14 @@
 {
-  "version": "1.59.7",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.7.zip",
+  "version": "1.59.8",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.8.zip",
   "changelog": [
+    {
+      "version": "1.59.8",
+      "date": "2026-12-17",
+      "changes": [
+        "Rapport comptable mensuel : « Livraison/Transport » reprend sa place dans le rapport, entre « Taxes de pneus » et « Locations ». Elle reste calculée AVANT les lignes par taux (option « prioritaire (avant les taux) » dans les réglages), donc ses montants ne changent pas par rapport à 1.59.7."
+      ]
+    },
     {
       "version": "1.59.7",
       "date": "2026-12-17",
