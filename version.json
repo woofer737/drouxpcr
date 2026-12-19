@@ -1,7 +1,15 @@
 {
-  "version": "1.59.10",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.10.zip",
+  "version": "1.59.11",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.11.zip",
   "changelog": [
+    {
+      "version": "1.59.11",
+      "date": "2026-12-19",
+      "changes": [
+        "Horaires : dans la fenêtre « Publier », choisis jusqu'à quelle date publier (jusqu'à 8 périodes, soit 16 semaines). Par défaut, Kubios propose la dernière période qui a des changements non publiés. Chaque employé avisé reçoit toutes les semaines de la plage dans son courriel et son PDF.",
+        "Courriel et PDF de l'employé : chaque semaine est titrée par sa date (« Semaine du … »)."
+      ]
+    },
     {
       "version": "1.59.10",
       "date": "2026-12-17",
