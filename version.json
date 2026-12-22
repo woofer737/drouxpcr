@@ -1,7 +1,14 @@
 {
-  "version": "1.59.11",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.11.zip",
+  "version": "1.59.12",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.12.zip",
   "changelog": [
+    {
+      "version": "1.59.12",
+      "date": "2026-12-22",
+      "changes": [
+        "Rapport des ventes : le coût (et donc le profit et la marge) utilise maintenant le coût MOYEN de Lightspeed, comme la colonne « Coût » de ses rapports. Kubios prenait le coût FIFO, qui peut être faux pour certains articles (ex. 0,01 $ au lieu de 21,97 $). Les journées déjà lues sont relues une fois, automatiquement, au prochain rapport."
+      ]
+    },
     {
       "version": "1.59.11",
       "date": "2026-12-19",
