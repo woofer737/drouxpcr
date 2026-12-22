@@ -1,7 +1,14 @@
 {
-  "version": "1.59.12",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.12.zip",
+  "version": "1.59.13",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.13.zip",
   "changelog": [
+    {
+      "version": "1.59.13",
+      "date": "2026-12-22",
+      "changes": [
+        "Comptes de crédit, « Rapport PDF à une date précise » : nouvelle case « Exclure les clients qui ont une limite de crédit », pour sortir seulement les comptes sans limite. Elle se combine avec « Exclure les clients à 0$ »."
+      ]
+    },
     {
       "version": "1.59.12",
       "date": "2026-12-22",
