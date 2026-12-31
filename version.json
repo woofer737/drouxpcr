@@ -1,7 +1,19 @@
 {
-  "version": "1.59.13",
-  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.59.13.zip",
+  "version": "1.60.0",
+  "download_url": "https://raw.githubusercontent.com/woofer737/drouxpcr/main/kubios-1.60.0.zip",
   "changelog": [
+    {
+      "version": "1.60.0",
+      "date": "2026-12-30",
+      "changes": [
+        "Nouveau design : menu clair à gauche dont les groupes s'ouvrent et se ferment, et en-tête blanc sur toutes les pages.",
+        "Accueil : ce qui t'attend (clients à plus de 90 jours, commandes web, horaires à publier, congés à approuver), les ventes des 7 derniers jours et les raccourcis.",
+        "Comptes à recevoir : liste des clients à gauche, fiche du client à droite. Nouveau filtre par âge (30, 60, 90 jours), totaux au bas de la liste, factures ouvertes d'abord et factures payées repliées.",
+        "Cellulaire : le menu devient un bouton, la fiche d'un client s'ouvre en plein écran avec un retour à la liste, et les pages ne débordent plus de l'écran.",
+        "Correction : après une recherche dans Comptes à recevoir, le premier clic sur un client pouvait être ignoré.",
+        "Correction : le soir, « Payée » proposait la date du lendemain et la facture restait due jusqu'au lendemain."
+      ]
+    },
     {
       "version": "1.59.13",
       "date": "2026-12-22",
